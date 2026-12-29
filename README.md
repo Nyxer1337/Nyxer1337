@@ -180,18 +180,18 @@ I believe the best way to learn technology is not only to read about it, but to 
 ## `root@nyx:~$ ./github_stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MiddleCAT1337&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiddleCAT1337&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&langs_count=8" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Nyxer1337&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF&rank_icon=github" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nyxer1337&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&langs_count=8" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MiddleCAT1337&theme=github-dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" />
+  <img src="https://streak-stats.demolab.com?user=Nyxer1337&theme=github-dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" />
 </p>
 
 ## `root@nyx:~$ ./contribution_activity`
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiddleCAT1337&theme=github_dark" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nyxer1337&theme=github_dark" width="95%" />
 </p>
 
 ## `root@nyx:~$ system_status`
@@ -212,8 +212,8 @@ I believe the best way to learn technology is not only to read about it, but to 
 ## `root@nyx:~$ cat ~/.socials`
 
 <p align="left">
-  <a href="https://github.com/MiddleCAT1337">
-    <img src="https://img.shields.io/badge/GitHub-MiddleCAT1337-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/Nyxer1337">
+    <img src="https://img.shields.io/badge/GitHub-Nyxer1337-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/@MiddleCat-c9r">
     <img src="https://img.shields.io/badge/YouTube-MiddleCat-0D1117?style=for-the-badge&logo=youtube&logoColor=white" />
@@ -223,5 +223,5 @@ I believe the best way to learn technology is not only to read about it, but to 
 <p align="center">
   「 Stay curious. Keep breaking things. Keep learning. 」
   <br />
-  <img src="https://komarev.com/ghpvc/?username=MiddleCAT1337&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=Nyxer1337&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" />
 </p>
